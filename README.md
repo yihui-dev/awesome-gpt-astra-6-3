@@ -6,6 +6,8 @@ English · [简体中文](<README.zh-CN.md>) · [繁體中文](<README.zh-TW.md>
 
 ![GPT-6.3 Astra gallery](images/cover.jpg)
 
+[Credits and timecodes for all 32 projects](CREDITS.md)
+
 Open a thumbnail to watch the original post. Select the title for project details and any prompt the creator shared.
 
 **Published prompts**　[Letters take shape in a cloud of gold dust](<prompts/maxifirtman-161073.md#prompt>) · [Oracle, a golden mechanism awakens at sea](<prompts/themianoo-183012.md#prompt>) · [A first-person walk through a WWI trench](<prompts/remoteugur-576620.md#prompt>)

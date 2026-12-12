@@ -6,6 +6,8 @@
 
 ![GPT-6.3 Astra 作品集](images/cover.jpg)
 
+[32 部精選作品的時間碼與作者](CREDITS.md)
+
 點選封面可看作者的原始貼文，點選標題可查看作品介紹和作者公開的提示詞。
 
 **已公開的提示詞**　[金色微粒匯聚成文字](<prompts/maxifirtman-161073.md#prompt>) · [《神諭降臨》海上的金色機關甦醒](<prompts/themianoo-183012.md#prompt>) · [第一人稱走進第一次世界大戰的壕溝](<prompts/remoteugur-576620.md#prompt>)

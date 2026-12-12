@@ -6,6 +6,8 @@
 
 ![GPT-6.3 Astra 作品集](images/cover.jpg)
 
+[32 部混剪作品的时间点和署名](CREDITS.md)
+
 点封面看作者原帖，点标题看作品详情和作者公开的提示词。
 
 **已公开的提示词**　[金色粒子聚成文字](<prompts/maxifirtman-161073.md#prompt>) · [《神谕降临》海上的金色机关苏醒](<prompts/themianoo-183012.md#prompt>) · [第一视角走过一战战壕](<prompts/remoteugur-576620.md#prompt>)

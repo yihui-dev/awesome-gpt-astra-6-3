@@ -4,9 +4,9 @@
 
 [@mylesBaiM](<https://x.com/mylesBaiM>) · 3D scenes · 1:00 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/mylesBaiM/status/2131569737691742515"><img alt="Lava meets the ocean beneath a solar eclipse" src="../images/mylesbaim-742515.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/mylesbaim-742515/video.d2b86c3de23b.mp4"><img alt="Lava meets the ocean beneath a solar eclipse" src="../images/mylesbaim-742515.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/mylesBaiM/status/2131569737691742515>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/mylesbaim-742515/video.d2b86c3de23b.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/mylesbaim-742515?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/mylesBaiM/status/2131569737691742515>)
 
 No exact prompt is available in the source material for this entry.
 

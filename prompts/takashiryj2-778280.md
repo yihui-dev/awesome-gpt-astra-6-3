@@ -4,9 +4,9 @@
 
 [@takashiryj2](<https://x.com/takashiryj2>) · Launch films · 0:20 · 1080 × 1920 · 2026-12-12
 
-<a href="https://x.com/takashiryj2/status/2131571112605778280"><img alt="From screen recording to a 20-second ad" src="../images/takashiryj2-778280.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/takashiryj2-778280/video.6c91427df982.mp4"><img alt="From screen recording to a 20-second ad" src="../images/takashiryj2-778280.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/takashiryj2/status/2131571112605778280>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/takashiryj2-778280/video.6c91427df982.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/takashiryj2-778280?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/takashiryj2/status/2131571112605778280>)
 
 No exact prompt is available in the source material for this entry.
 

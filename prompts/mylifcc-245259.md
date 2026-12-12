@@ -4,9 +4,9 @@
 
 [@mylifcc](<https://x.com/mylifcc>) · Games & interactive experiences · 0:43 · 1920 × 834 · 2026-12-11
 
-<a href="https://x.com/mylifcc/status/2131479165413245259"><img alt="A twistable cube of 27 Chongqing city blocks" src="../images/mylifcc-245259.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/mylifcc-245259/video.925c7b88cc9a.mp4"><img alt="A twistable cube of 27 Chongqing city blocks" src="../images/mylifcc-245259.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/mylifcc/status/2131479165413245259>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/mylifcc-245259/video.925c7b88cc9a.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/mylifcc-245259?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/mylifcc/status/2131479165413245259>)
 
 No exact prompt is available in the source material for this entry.
 

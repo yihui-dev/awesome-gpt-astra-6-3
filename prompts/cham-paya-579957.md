@@ -4,9 +4,9 @@
 
 [@cham\_paya](<https://x.com/cham_paya>) · Motion graphics & animation · 0:12 · 1280 × 640 · 2026-12-12
 
-<a href="https://x.com/cham_paya/status/2131570685600579957"><img alt="A luminous whale crosses the moon" src="../images/cham-paya-579957.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/cham-paya-579957/video.0fb34fc71d06.mp4"><img alt="A luminous whale crosses the moon" src="../images/cham-paya-579957.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/cham_paya/status/2131570685600579957>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/cham-paya-579957/video.0fb34fc71d06.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/cham-paya-579957?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/cham_paya/status/2131570685600579957>)
 
 No exact prompt is available in the source material for this entry.
 

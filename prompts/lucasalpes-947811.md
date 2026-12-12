@@ -4,9 +4,9 @@
 
 [@lucasalpes](<https://x.com/lucasalpes>) · Games & interactive experiences · 1:02 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/lucasalpes/status/2131532365964947811"><img alt="An exploded view of a car wheel on the web" src="../images/lucasalpes-947811.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/lucasalpes-947811/video.f781ed843832.mp4"><img alt="An exploded view of a car wheel on the web" src="../images/lucasalpes-947811.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/lucasalpes/status/2131532365964947811>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/lucasalpes-947811/video.f781ed843832.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/lucasalpes-947811?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/lucasalpes/status/2131532365964947811>)
 
 No exact prompt is available in the source material for this entry.
 

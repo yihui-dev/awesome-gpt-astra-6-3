@@ -4,9 +4,9 @@
 
 [@alina\_aalx](<https://x.com/alina_aalx>) · 3D scenes · 0:12 · 936 × 1128 · 2026-12-11
 
-<a href="https://x.com/alina_aalx/status/2131513993315406069"><img alt="A room beneath a swirling galaxy" src="../images/alina-aalx-406069.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/alina-aalx-406069/video.ce8ddfd0352a.mp4"><img alt="A room beneath a swirling galaxy" src="../images/alina-aalx-406069.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/alina_aalx/status/2131513993315406069>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/alina-aalx-406069/video.ce8ddfd0352a.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/alina-aalx-406069?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/alina_aalx/status/2131513993315406069>)
 
 No exact prompt is available in the source material for this entry.
 

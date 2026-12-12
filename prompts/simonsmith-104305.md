@@ -4,9 +4,9 @@
 
 [@\_simonsmith](<https://x.com/_simonsmith>) · Motion graphics & animation · 0:33 · 1080 × 1080 · 2026-12-12
 
-<a href="https://x.com/_simonsmith/status/2131566674365104305"><img alt="A hummed melody becomes a song" src="../images/simonsmith-104305.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/simonsmith-104305/video.f5280e644381.mp4"><img alt="A hummed melody becomes a song" src="../images/simonsmith-104305.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/_simonsmith/status/2131566674365104305>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/simonsmith-104305/video.f5280e644381.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/simonsmith-104305?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/_simonsmith/status/2131566674365104305>)
 
 No exact prompt is available in the source material for this entry.
 

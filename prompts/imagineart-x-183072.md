@@ -4,9 +4,9 @@
 
 [@ImagineArt\_X](<https://x.com/ImagineArt_X>) · Games & interactive experiences · 0:30 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/ImagineArt_X/status/2131518868980183072"><img alt="An interactive PS5 controller in the browser" src="../images/imagineart-x-183072.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/imagineart-x-183072/video.08fd3f4175f8.mp4"><img alt="An interactive PS5 controller in the browser" src="../images/imagineart-x-183072.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/ImagineArt_X/status/2131518868980183072>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/imagineart-x-183072/video.08fd3f4175f8.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/imagineart-x-183072?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/ImagineArt_X/status/2131518868980183072>)
 
 No exact prompt is available in the source material for this entry.
 

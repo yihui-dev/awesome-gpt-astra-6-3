@@ -4,9 +4,9 @@
 
 [@adilinthewild](<https://x.com/adilinthewild>) · 3D scenes · 1:00 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/adilinthewild/status/2131576342814884294"><img alt="A planet rises over a crimson landscape" src="../images/adilinthewild-884294.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/adilinthewild-884294/video.a9a0579919e0.mp4"><img alt="A planet rises over a crimson landscape" src="../images/adilinthewild-884294.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/adilinthewild/status/2131576342814884294>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/adilinthewild-884294/video.a9a0579919e0.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/adilinthewild-884294?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/adilinthewild/status/2131576342814884294>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@lepadphone](<https://x.com/lepadphone>) · 3D scenes · 1:15 · 1384 × 1080 · 2026-12-11
 
-<a href="https://x.com/lepadphone/status/2131520908150067623"><img alt="A floating Chinese palace built in code" src="../images/lepadphone-067623.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/lepadphone-067623/video.32ee05312255.mp4"><img alt="A floating Chinese palace built in code" src="../images/lepadphone-067623.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/lepadphone/status/2131520908150067623>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/lepadphone-067623/video.32ee05312255.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/lepadphone-067623?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/lepadphone/status/2131520908150067623>)
 
 No exact prompt is available in the source material for this entry.
 

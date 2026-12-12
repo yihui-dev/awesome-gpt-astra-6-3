@@ -4,9 +4,9 @@
 
 [@MiraMusic\_AI](<https://x.com/MiraMusic_AI>) · Motion graphics & animation · 0:24 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><img alt="Re-editing a dance video from a reference" src="../images/miramusic-ai-512152.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/miramusic-ai-512152/video.410ff8cdac4d.mp4"><img alt="Re-editing a dance video from a reference" src="../images/miramusic-ai-512152.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/MiraMusic_AI/status/2131577164231512152>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/miramusic-ai-512152/video.410ff8cdac4d.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/miramusic-ai-512152?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/MiraMusic_AI/status/2131577164231512152>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@NicolaManzini](<https://x.com/NicolaManzini>) · 3D scenes · 0:24 · 720 × 720 · 2026-12-11
 
-<a href="https://x.com/NicolaManzini/status/2131507989248905659"><img alt="Eight Three.js scenes from the same benchmark" src="../images/nicolamanzini-905659.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/nicolamanzini-905659/video.d6bf513fce81.mp4"><img alt="Eight Three.js scenes from the same benchmark" src="../images/nicolamanzini-905659.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/NicolaManzini/status/2131507989248905659>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/nicolamanzini-905659/video.d6bf513fce81.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/nicolamanzini-905659?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/NicolaManzini/status/2131507989248905659>)
 
 No exact prompt is available in the source material for this entry.
 

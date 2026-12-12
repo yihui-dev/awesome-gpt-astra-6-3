@@ -4,9 +4,9 @@
 
 [@Intelligence\_ai](<https://x.com/Intelligence_ai>) · Model comparisons · 0:22 · 1080 × 1080 · 2026-12-11
 
-<a href="https://x.com/Intelligence_ai/status/2131484300965220860"><img alt="A lighthouse drawn by two generations of Astra" src="../images/intelligence-ai-220860.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/intelligence-ai-220860/video.530908c986eb.mp4"><img alt="A lighthouse drawn by two generations of Astra" src="../images/intelligence-ai-220860.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Intelligence_ai/status/2131484300965220860>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/intelligence-ai-220860/video.530908c986eb.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/intelligence-ai-220860?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Intelligence_ai/status/2131484300965220860>)
 
 No exact prompt is available in the source material for this entry.
 

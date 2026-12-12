@@ -4,9 +4,9 @@
 
 [@vladvxr](<https://x.com/vladvxr>) · 3D scenes · 1:39 · 1660 × 720 · 2026-12-12
 
-<a href="https://x.com/vladvxr/status/2131575373939069185"><img alt="Rebuilding the Tron: Legacy opening in Blender" src="../images/vladvxr-069185.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/vladvxr-069185/video.4f12ae44d374.mp4"><img alt="Rebuilding the Tron: Legacy opening in Blender" src="../images/vladvxr-069185.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/vladvxr/status/2131575373939069185>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/vladvxr-069185/video.4f12ae44d374.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/vladvxr-069185?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/vladvxr/status/2131575373939069185>)
 
 No exact prompt is available in the source material for this entry.
 

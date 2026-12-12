@@ -4,9 +4,9 @@
 
 [@talkaboutdesign](<https://x.com/talkaboutdesign>) · Games & interactive experiences · 0:57 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/talkaboutdesign/status/2131564778841665906"><img alt="A journey across a fogbound game world" src="../images/talkaboutdesign-665906.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/talkaboutdesign-665906/video.87013a7338b8.mp4"><img alt="A journey across a fogbound game world" src="../images/talkaboutdesign-665906.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/talkaboutdesign/status/2131564778841665906>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/talkaboutdesign-665906/video.87013a7338b8.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/talkaboutdesign-665906?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/talkaboutdesign/status/2131564778841665906>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@Stargridcompass](<https://x.com/Stargridcompass>) · Motion graphics & animation · 0:45 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/Stargridcompass/status/2131509339362042355"><img alt="A pelican pedals through the city" src="../images/stargridcompass-042355.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/stargridcompass-042355/video.d1dcd20f7fc4.mp4"><img alt="A pelican pedals through the city" src="../images/stargridcompass-042355.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Stargridcompass/status/2131509339362042355>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/stargridcompass-042355/video.d1dcd20f7fc4.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/stargridcompass-042355?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Stargridcompass/status/2131509339362042355>)
 
 No exact prompt is available in the source material for this entry.
 

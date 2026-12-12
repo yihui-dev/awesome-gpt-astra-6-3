@@ -4,9 +4,9 @@ Tomotion 配音功能宣传片 · Tomotion 配音功能廣告
 
 [@ai\_ninjago](<https://x.com/ai_ninjago>) · Launch films · 0:21 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/ai_ninjago/status/2131575827980783875"><img alt="A Tomotion ad featuring voiceover tools" src="../images/ai-ninjago-783875.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/ai-ninjago-783875/video.c39c8ddc0f32.mp4"><img alt="A Tomotion ad featuring voiceover tools" src="../images/ai-ninjago-783875.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/ai_ninjago/status/2131575827980783875>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/ai-ninjago-783875/video.c39c8ddc0f32.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/ai-ninjago-783875?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/ai_ninjago/status/2131575827980783875>)
 
 No exact prompt is available in the source material for this entry.
 

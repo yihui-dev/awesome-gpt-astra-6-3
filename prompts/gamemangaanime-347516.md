@@ -4,9 +4,9 @@
 
 [@gamemangaanime](<https://x.com/gamemangaanime>) · 3D scenes · 0:19 · 1080 × 1350 · 2026-12-12
 
-<a href="https://x.com/gamemangaanime/status/2131539601630347516"><img alt="A low-poly character in a nun’s habit" src="../images/gamemangaanime-347516.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/gamemangaanime-347516/video.2d7111dda431.mp4"><img alt="A low-poly character in a nun’s habit" src="../images/gamemangaanime-347516.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/gamemangaanime/status/2131539601630347516>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/gamemangaanime-347516/video.2d7111dda431.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/gamemangaanime-347516?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/gamemangaanime/status/2131539601630347516>)
 
 No exact prompt is available in the source material for this entry.
 

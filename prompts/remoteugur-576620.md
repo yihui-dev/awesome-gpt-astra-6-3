@@ -4,9 +4,9 @@
 
 [@remoteugur](<https://x.com/remoteugur>) · 3D scenes · 1:00 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/remoteugur/status/2131566944507576620"><img alt="A first-person walk through a WWI trench" src="../images/remoteugur-576620.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/remoteugur-576620/video.e4568380a921.mp4"><img alt="A first-person walk through a WWI trench" src="../images/remoteugur-576620.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/remoteugur/status/2131566944507576620>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/remoteugur-576620/video.e4568380a921.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/remoteugur-576620?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/remoteugur/status/2131566944507576620>)
 
 ## Prompt
 

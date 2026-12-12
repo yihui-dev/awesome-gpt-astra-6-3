@@ -4,9 +4,9 @@
 
 [@ToolBraidComp](<https://x.com/ToolBraidComp>) · 3D scenes · 0:30 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/ToolBraidComp/status/2131514502273257981"><img alt="A city hidden inside a pocket watch" src="../images/toolbraidcomp-257981.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/toolbraidcomp-257981/video.e5577370d6a9.mp4"><img alt="A city hidden inside a pocket watch" src="../images/toolbraidcomp-257981.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/ToolBraidComp/status/2131514502273257981>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/toolbraidcomp-257981/video.e5577370d6a9.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/toolbraidcomp-257981?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/ToolBraidComp/status/2131514502273257981>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@jetbrains](<https://x.com/jetbrains>) · 3D scenes · 0:36 · 1920 × 1242 · 2026-12-11
 
-<a href="https://x.com/jetbrains/status/2131465293692334235"><img alt="A diver swims past stained glass" src="../images/jetbrains-334235.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/jetbrains-334235/video.a6cca19e605e.mp4"><img alt="A diver swims past stained glass" src="../images/jetbrains-334235.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/jetbrains/status/2131465293692334235>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/jetbrains-334235/video.a6cca19e605e.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/jetbrains-334235?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/jetbrains/status/2131465293692334235>)
 
 No exact prompt is available in the source material for this entry.
 

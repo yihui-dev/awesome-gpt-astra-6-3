@@ -4,9 +4,9 @@ Astra 与 Opus 的猴子建模对比 · Astra 與 Opus 的 3D 猴子模型比較
 
 [@IryhaCodex](<https://x.com/IryhaCodex>) · Model comparisons · 0:21 · 1280 × 1440 · 2026-12-11
 
-<a href="https://x.com/IryhaCodex/status/2131479522776416305"><img alt="A 3D monkey modeled by Astra and Opus" src="../images/iryhacodex-416305.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/iryhacodex-416305/video.2987739bf89b.mp4"><img alt="A 3D monkey modeled by Astra and Opus" src="../images/iryhacodex-416305.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/IryhaCodex/status/2131479522776416305>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/iryhacodex-416305/video.2987739bf89b.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/iryhacodex-416305?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/IryhaCodex/status/2131479522776416305>)
 
 No exact prompt is available in the source material for this entry.
 

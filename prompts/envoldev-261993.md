@@ -4,9 +4,9 @@
 
 [@EnvolDev](<https://x.com/EnvolDev>) · Model comparisons · 0:25 · 1920 × 1706 · 2026-12-11
 
-<a href="https://x.com/EnvolDev/status/2131517659976261993"><img alt="Four takes on an alpine seaplane flight" src="../images/envoldev-261993.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/envoldev-261993/video.84e67df5577d.mp4"><img alt="Four takes on an alpine seaplane flight" src="../images/envoldev-261993.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/EnvolDev/status/2131517659976261993>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/envoldev-261993/video.84e67df5577d.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/envoldev-261993?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/EnvolDev/status/2131517659976261993>)
 
 No exact prompt is available in the source material for this entry.
 

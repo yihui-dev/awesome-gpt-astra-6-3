@@ -4,9 +4,9 @@
 
 [@turingou](<https://x.com/turingou>) · Launch films · 1:00 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/turingou/status/2131500866461147342"><img alt="Introducing Tuwa in one minute" src="../images/turingou-147342.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/turingou-147342/video.d82288bf8cf5.mp4"><img alt="Introducing Tuwa in one minute" src="../images/turingou-147342.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/turingou/status/2131500866461147342>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/turingou-147342/video.d82288bf8cf5.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/turingou-147342?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/turingou/status/2131500866461147342>)
 
 No exact prompt is available in the source material for this entry.
 

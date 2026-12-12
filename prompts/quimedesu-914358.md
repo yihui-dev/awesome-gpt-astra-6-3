@@ -4,9 +4,9 @@
 
 [@quimedesu](<https://x.com/quimedesu>) · 3D scenes · 2:00 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/quimedesu/status/2131505280319914358"><img alt="A dragon soars over a cliffside city" src="../images/quimedesu-914358.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/quimedesu-914358/video.79414f7e03f8.mp4"><img alt="A dragon soars over a cliffside city" src="../images/quimedesu-914358.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/quimedesu/status/2131505280319914358>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/quimedesu-914358/video.79414f7e03f8.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/quimedesu-914358?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/quimedesu/status/2131505280319914358>)
 
 No exact prompt is available in the source material for this entry.
 

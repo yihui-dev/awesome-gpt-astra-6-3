@@ -4,9 +4,9 @@
 
 [@Miguel07Code](<https://x.com/Miguel07Code>) · Launch films · 1:00 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/Miguel07Code/status/2131476115395063990"><img alt="Recreating Claude’s launch film in HyperFrames" src="../images/miguel07code-063990.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/miguel07code-063990/video.7b1720258886.mp4"><img alt="Recreating Claude’s launch film in HyperFrames" src="../images/miguel07code-063990.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Miguel07Code/status/2131476115395063990>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/miguel07code-063990/video.7b1720258886.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/miguel07code-063990?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Miguel07Code/status/2131476115395063990>)
 
 No exact prompt is available in the source material for this entry.
 

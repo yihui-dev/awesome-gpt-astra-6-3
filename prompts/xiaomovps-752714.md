@@ -4,9 +4,9 @@
 
 [@xiaomovps](<https://x.com/xiaomovps>) · 3D scenes · 0:30 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/xiaomovps/status/2131565486416752714"><img alt="A SpaceX rocket lands at sea in HTML" src="../images/xiaomovps-752714.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/xiaomovps-752714/video.8932b1954319.mp4"><img alt="A SpaceX rocket lands at sea in HTML" src="../images/xiaomovps-752714.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/xiaomovps/status/2131565486416752714>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/xiaomovps-752714/video.8932b1954319.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/xiaomovps-752714?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/xiaomovps/status/2131565486416752714>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@remoteugur](<https://x.com/remoteugur>) · Model comparisons · 0:20 · 1920 × 644 · 2026-12-11
 
-<a href="https://x.com/remoteugur/status/2131513264068772335"><img alt="Two models simulate a ship in rough seas" src="../images/remoteugur-772335.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/remoteugur-772335/video.b3eea94e3a1d.mp4"><img alt="Two models simulate a ship in rough seas" src="../images/remoteugur-772335.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/remoteugur/status/2131513264068772335>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/remoteugur-772335/video.b3eea94e3a1d.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/remoteugur-772335?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/remoteugur/status/2131513264068772335>)
 
 No exact prompt is available in the source material for this entry.
 

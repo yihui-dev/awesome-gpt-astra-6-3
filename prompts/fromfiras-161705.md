@@ -4,9 +4,9 @@
 
 [@fromfiras](<https://x.com/fromfiras>) · Launch films · 1:00 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/fromfiras/status/2131517845444161705"><img alt="A game trailer inspired by Las Vegas nightlife" src="../images/fromfiras-161705.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/fromfiras-161705/video.a00fdd7cc12b.mp4"><img alt="A game trailer inspired by Las Vegas nightlife" src="../images/fromfiras-161705.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/fromfiras/status/2131517845444161705>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/fromfiras-161705/video.a00fdd7cc12b.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/fromfiras-161705?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/fromfiras/status/2131517845444161705>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@wing\_sky\_nine](<https://x.com/wing_sky_nine>) · 3D scenes · 0:32 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/wing_sky_nine/status/2131493579722002679"><img alt="A ringed planet drifts through space" src="../images/wing-sky-nine-002679.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/wing-sky-nine-002679/video.551f518b01d3.mp4"><img alt="A ringed planet drifts through space" src="../images/wing-sky-nine-002679.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/wing_sky_nine/status/2131493579722002679>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/wing-sky-nine-002679/video.551f518b01d3.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/wing-sky-nine-002679?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/wing_sky_nine/status/2131493579722002679>)
 
 No exact prompt is available in the source material for this entry.
 

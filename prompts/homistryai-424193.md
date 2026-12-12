@@ -4,9 +4,9 @@
 
 [@Homistryai](<https://x.com/Homistryai>) · Launch films · 0:29 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/Homistryai/status/2131564525472424193"><img alt="Planning a Christmas interior with Homistry" src="../images/homistryai-424193.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/homistryai-424193/video.29e83c0f1e74.mp4"><img alt="Planning a Christmas interior with Homistry" src="../images/homistryai-424193.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Homistryai/status/2131564525472424193>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/homistryai-424193/video.29e83c0f1e74.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/homistryai-424193?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Homistryai/status/2131564525472424193>)
 
 No exact prompt is available in the source material for this entry.
 

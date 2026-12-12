@@ -4,9 +4,9 @@
 
 [@cfenghub](<https://x.com/cfenghub>) · Games & interactive experiences · 0:49 · 1920 × 1002 · 2026-12-12
 
-<a href="https://x.com/cfenghub/status/2131574684307390965"><img alt="A first-person shooter in a 623 KB webpage" src="../images/cfenghub-390965.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/cfenghub-390965/video.52a8f61d9382.mp4"><img alt="A first-person shooter in a 623 KB webpage" src="../images/cfenghub-390965.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/cfenghub/status/2131574684307390965>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/cfenghub-390965/video.52a8f61d9382.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/cfenghub-390965?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/cfenghub/status/2131574684307390965>)
 
 No exact prompt is available in the source material for this entry.
 

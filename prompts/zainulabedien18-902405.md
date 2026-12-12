@@ -4,9 +4,9 @@
 
 [@ZainUlAbedien18](<https://x.com/ZainUlAbedien18>) · Launch films · 0:26 · 1600 × 900 · 2026-12-11
 
-<a href="https://x.com/ZainUlAbedien18/status/2131506805708902405"><img alt="A crimson gown against a snowy ridge" src="../images/zainulabedien18-902405.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/zainulabedien18-902405/video.82911e95a39a.mp4"><img alt="A crimson gown against a snowy ridge" src="../images/zainulabedien18-902405.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/ZainUlAbedien18/status/2131506805708902405>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/zainulabedien18-902405/video.82911e95a39a.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/zainulabedien18-902405?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/ZainUlAbedien18/status/2131506805708902405>)
 
 No exact prompt is available in the source material for this entry.
 

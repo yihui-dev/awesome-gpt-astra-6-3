@@ -4,9 +4,9 @@
 
 [@Atg\_Tsukimao](<https://x.com/Atg_Tsukimao>) · Games & interactive experiences · 0:34 · 888 × 1920 · 2026-12-12
 
-<a href="https://x.com/Atg_Tsukimao/status/2131573001804284083"><img alt="A festival shooting gallery with simulated physics" src="../images/atg-tsukimao-284083.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/atg-tsukimao-284083/video.183012cd4b3f.mp4"><img alt="A festival shooting gallery with simulated physics" src="../images/atg-tsukimao-284083.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Atg_Tsukimao/status/2131573001804284083>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/atg-tsukimao-284083/video.183012cd4b3f.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/atg-tsukimao-284083?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Atg_Tsukimao/status/2131573001804284083>)
 
 No exact prompt is available in the source material for this entry.
 

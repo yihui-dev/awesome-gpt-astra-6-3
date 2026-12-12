@@ -4,9 +4,9 @@
 
 [@heyorvian](<https://x.com/heyorvian>) · 3D scenes · 1:30 · 1232 × 560 · 2026-12-11
 
-<a href="https://x.com/heyorvian/status/2131500746051112995"><img alt="A small robot on a country road at sunset" src="../images/heyorvian-112995.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/heyorvian-112995/video.0c9d48da44be.mp4"><img alt="A small robot on a country road at sunset" src="../images/heyorvian-112995.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/heyorvian/status/2131500746051112995>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/heyorvian-112995/video.0c9d48da44be.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/heyorvian-112995?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/heyorvian/status/2131500746051112995>)
 
 No exact prompt is available in the source material for this entry.
 

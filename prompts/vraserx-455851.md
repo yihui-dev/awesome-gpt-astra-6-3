@@ -4,9 +4,9 @@
 
 [@VraserX](<https://x.com/VraserX>) · Games & interactive experiences · 1:00 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/VraserX/status/2131466276329455851"><img alt="A sci-fi corridor shooter" src="../images/vraserx-455851.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/vraserx-455851/video.71ce1b1aa3c1.mp4"><img alt="A sci-fi corridor shooter" src="../images/vraserx-455851.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/VraserX/status/2131466276329455851>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/vraserx-455851/video.71ce1b1aa3c1.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/vraserx-455851?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/VraserX/status/2131466276329455851>)
 
 No exact prompt is available in the source material for this entry.
 

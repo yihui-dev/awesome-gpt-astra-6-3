@@ -4,9 +4,9 @@ Bold.org 应用锁功能发布片 · Bold.org App 鎖定功能介紹
 
 [@quintanilha](<https://x.com/quintanilha>) · Launch films · 0:20 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/quintanilha/status/2131476791265026177"><img alt="A release video for Bold.org’s app lock" src="../images/quintanilha-026177.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/quintanilha-026177/video.f2fa2deb5b43.mp4"><img alt="A release video for Bold.org’s app lock" src="../images/quintanilha-026177.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/quintanilha/status/2131476791265026177>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/quintanilha-026177/video.f2fa2deb5b43.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/quintanilha-026177?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/quintanilha/status/2131476791265026177>)
 
 No exact prompt is available in the source material for this entry.
 

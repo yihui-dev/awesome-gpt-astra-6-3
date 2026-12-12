@@ -4,9 +4,9 @@
 
 [@cg\_ftLab](<https://x.com/cg_ftLab>) · 3D scenes · 0:22 · 970 × 720 · 2026-12-12
 
-<a href="https://x.com/cg_ftLab/status/2131573809081934133"><img alt="A mechanical scorpion comes to life in Three.js" src="../images/cg-ftlab-934133.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/cg-ftlab-934133/video.450df13148c8.mp4"><img alt="A mechanical scorpion comes to life in Three.js" src="../images/cg-ftlab-934133.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/cg_ftLab/status/2131573809081934133>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/cg-ftlab-934133/video.450df13148c8.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/cg-ftlab-934133?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/cg_ftLab/status/2131573809081934133>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@expvalu](<https://x.com/expvalu>) · Motion graphics & animation · 0:39 · 1694 × 720 · 2026-12-12
 
-<a href="https://x.com/expvalu/status/2131567824359596269"><img alt="A single note becomes a world of mountains and light" src="../images/expvalu-596269.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/expvalu-596269/video.e0452b4d32ad.mp4"><img alt="A single note becomes a world of mountains and light" src="../images/expvalu-596269.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/expvalu/status/2131567824359596269>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/expvalu-596269/video.e0452b4d32ad.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/expvalu-596269?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/expvalu/status/2131567824359596269>)
 
 No exact prompt is available in the source material for this entry.
 

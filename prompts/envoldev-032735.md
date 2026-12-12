@@ -4,9 +4,9 @@
 
 [@EnvolDev](<https://x.com/EnvolDev>) · Model comparisons · 0:25 · 1080 × 1920 · 2026-12-11
 
-<a href="https://x.com/EnvolDev/status/2131491100104032735"><img alt="Three models take on the Emerald Wave surfing prompt" src="../images/envoldev-032735.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/envoldev-032735/video.dd8189c3dec7.mp4"><img alt="Three models take on the Emerald Wave surfing prompt" src="../images/envoldev-032735.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/EnvolDev/status/2131491100104032735>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/envoldev-032735/video.dd8189c3dec7.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/envoldev-032735?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/EnvolDev/status/2131491100104032735>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@Densitylucky](<https://x.com/Densitylucky>) · Model comparisons · 0:36 · 1706 × 1920 · 2026-12-12
 
-<a href="https://x.com/Densitylucky/status/2131569731484233883"><img alt="Two Astra models light an underwater cathedral" src="../images/densitylucky-233883.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/densitylucky-233883/video.13796df8e86d.mp4"><img alt="Two Astra models light an underwater cathedral" src="../images/densitylucky-233883.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Densitylucky/status/2131569731484233883>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/densitylucky-233883/video.13796df8e86d.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/densitylucky-233883?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Densitylucky/status/2131569731484233883>)
 
 No exact prompt is available in the source material for this entry.
 

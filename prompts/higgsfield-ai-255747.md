@@ -4,9 +4,9 @@
 
 [@higgsfield\_ai](<https://x.com/higgsfield_ai>) · Motion graphics & animation · 0:24 · 1440 × 1080 · 2026-12-11
 
-<a href="https://x.com/higgsfield_ai/status/2131507598625255747"><img alt="A train crosses the river at dusk" src="../images/higgsfield-ai-255747.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/higgsfield-ai-255747/video.eb9cfc213faf.mp4"><img alt="A train crosses the river at dusk" src="../images/higgsfield-ai-255747.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/higgsfield_ai/status/2131507598625255747>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/higgsfield-ai-255747/video.eb9cfc213faf.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-255747?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/higgsfield_ai/status/2131507598625255747>)
 
 No exact prompt is available in the source material for this entry.
 

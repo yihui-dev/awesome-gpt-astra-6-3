@@ -4,9 +4,9 @@
 
 [@tetumemo](<https://x.com/tetumemo>) · Explainers · 1:30 · 1280 × 720 · 2026-12-12
 
-<a href="https://x.com/tetumemo/status/2131571333721207009"><img alt="Breaking down Igarashi’s 2016 win over Slater" src="../images/tetumemo-207009.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/tetumemo-207009/video.f263d3b2f386.mp4"><img alt="Breaking down Igarashi’s 2016 win over Slater" src="../images/tetumemo-207009.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/tetumemo/status/2131571333721207009>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/tetumemo-207009/video.f263d3b2f386.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/tetumemo-207009?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/tetumemo/status/2131571333721207009>)
 
 No exact prompt is available in the source material for this entry.
 

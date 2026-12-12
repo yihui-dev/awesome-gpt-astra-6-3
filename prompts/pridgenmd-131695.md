@@ -4,9 +4,9 @@
 
 [@pridgenmd](<https://x.com/pridgenmd>) · Explainers · 0:40 · 1080 × 1080 · 2026-12-12
 
-<a href="https://x.com/pridgenmd/status/2131568720376131695"><img alt="Four heart murmurs in sound and motion" src="../images/pridgenmd-131695.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/pridgenmd-131695/video.f86a7d9af057.mp4"><img alt="Four heart murmurs in sound and motion" src="../images/pridgenmd-131695.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/pridgenmd/status/2131568720376131695>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/pridgenmd-131695/video.f86a7d9af057.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/pridgenmd-131695?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/pridgenmd/status/2131568720376131695>)
 
 No exact prompt is available in the source material for this entry.
 

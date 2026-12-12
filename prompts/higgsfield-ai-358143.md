@@ -4,9 +4,9 @@
 
 [@higgsfield\_ai](<https://x.com/higgsfield_ai>) · Explainers · 1:00 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/higgsfield_ai/status/2131564077793358143"><img alt="Ten scales of the universe in one shot" src="../images/higgsfield-ai-358143.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/higgsfield-ai-358143/video.d6a11f52e189.mp4"><img alt="Ten scales of the universe in one shot" src="../images/higgsfield-ai-358143.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/higgsfield_ai/status/2131564077793358143>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/higgsfield-ai-358143/video.d6a11f52e189.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/higgsfield-ai-358143?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/higgsfield_ai/status/2131564077793358143>)
 
 No exact prompt is available in the source material for this entry.
 

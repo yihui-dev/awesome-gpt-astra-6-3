@@ -4,9 +4,9 @@
 
 [@jerryjliu0](<https://x.com/jerryjliu0>) · Explainers · 0:43 · 1280 × 720 · 2026-12-12
 
-<a href="https://x.com/jerryjliu0/status/2131563910495076762"><img alt="Can a small OCR model read a Caltrain timetable?" src="../images/jerryjliu0-076762.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/jerryjliu0-076762/video.3b085c6f911f.mp4"><img alt="Can a small OCR model read a Caltrain timetable?" src="../images/jerryjliu0-076762.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/jerryjliu0/status/2131563910495076762>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/jerryjliu0-076762/video.3b085c6f911f.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/jerryjliu0-076762?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/jerryjliu0/status/2131563910495076762>)
 
 No exact prompt is available in the source material for this entry.
 

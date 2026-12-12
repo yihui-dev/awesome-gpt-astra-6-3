@@ -4,9 +4,9 @@
 
 [@SnooptyX](<https://x.com/SnooptyX>) · 3D scenes · 0:18 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/SnooptyX/status/2131504616743522339"><img alt="A kayak glides under a bridge in cherry blossom season" src="../images/snooptyx-522339.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/snooptyx-522339/video.3be447cc95cf.mp4"><img alt="A kayak glides under a bridge in cherry blossom season" src="../images/snooptyx-522339.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/SnooptyX/status/2131504616743522339>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/snooptyx-522339/video.3be447cc95cf.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/snooptyx-522339?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/SnooptyX/status/2131504616743522339>)
 
 No exact prompt is available in the source material for this entry.
 

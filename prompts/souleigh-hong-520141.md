@@ -4,9 +4,9 @@
 
 [@Souleigh\_Hong](<https://x.com/Souleigh_Hong>) · Motion graphics & animation · 0:32 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/Souleigh_Hong/status/2131579372985520141"><img alt="The editing robot that turned a city into a timeline" src="../images/souleigh-hong-520141.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/souleigh-hong-520141/video.778d5983e68e.mp4"><img alt="The editing robot that turned a city into a timeline" src="../images/souleigh-hong-520141.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Souleigh_Hong/status/2131579372985520141>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/souleigh-hong-520141/video.778d5983e68e.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/souleigh-hong-520141?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Souleigh_Hong/status/2131579372985520141>)
 
 No exact prompt is available in the source material for this entry.
 

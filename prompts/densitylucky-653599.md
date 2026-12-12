@@ -4,9 +4,9 @@
 
 [@Densitylucky](<https://x.com/Densitylucky>) · Games & interactive experiences · 1:14 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/Densitylucky/status/2131480808267653599"><img alt="Gliding over dunes at sunset" src="../images/densitylucky-653599.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/densitylucky-653599/video.ce438759b9ba.mp4"><img alt="Gliding over dunes at sunset" src="../images/densitylucky-653599.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Densitylucky/status/2131480808267653599>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/densitylucky-653599/video.ce438759b9ba.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/densitylucky-653599?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Densitylucky/status/2131480808267653599>)
 
 No exact prompt is available in the source material for this entry.
 

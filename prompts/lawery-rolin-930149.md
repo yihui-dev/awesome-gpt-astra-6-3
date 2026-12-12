@@ -4,9 +4,9 @@
 
 [@lawery\_rolin](<https://x.com/lawery_rolin>) · Motion graphics & animation · 0:56 · 1080 × 1350 · 2026-12-12
 
-<a href="https://x.com/lawery_rolin/status/2131565952256930149"><img alt="Rebuilding a scene from 56 seconds of sound alone" src="../images/lawery-rolin-930149.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/lawery-rolin-930149/video.de10e01c36f2.mp4"><img alt="Rebuilding a scene from 56 seconds of sound alone" src="../images/lawery-rolin-930149.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/lawery_rolin/status/2131565952256930149>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/lawery-rolin-930149/video.de10e01c36f2.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/lawery-rolin-930149?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/lawery_rolin/status/2131565952256930149>)
 
 No exact prompt is available in the source material for this entry.
 

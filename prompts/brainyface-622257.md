@@ -4,9 +4,9 @@
 
 [@brainyface](<https://x.com/brainyface>) · Motion graphics & animation · 0:15 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/brainyface/status/2131566646401622257"><img alt="A retro jet ski race inspired by the Nintendo 64" src="../images/brainyface-622257.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/brainyface-622257/video.fe85a39aea09.mp4"><img alt="A retro jet ski race inspired by the Nintendo 64" src="../images/brainyface-622257.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/brainyface/status/2131566646401622257>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/brainyface-622257/video.fe85a39aea09.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/brainyface-622257?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/brainyface/status/2131566646401622257>)
 
 No exact prompt is available in the source material for this entry.
 

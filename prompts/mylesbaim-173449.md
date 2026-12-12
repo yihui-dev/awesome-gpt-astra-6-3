@@ -4,9 +4,9 @@
 
 [@mylesBaiM](<https://x.com/mylesBaiM>) · 3D scenes · 0:30 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/mylesBaiM/status/2131539529534173449"><img alt="The Alps through a train window" src="../images/mylesbaim-173449.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/mylesbaim-173449/video.0076eee254cc.mp4"><img alt="The Alps through a train window" src="../images/mylesbaim-173449.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/mylesBaiM/status/2131539529534173449>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/mylesbaim-173449/video.0076eee254cc.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/mylesbaim-173449?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/mylesBaiM/status/2131539529534173449>)
 
 No exact prompt is available in the source material for this entry.
 

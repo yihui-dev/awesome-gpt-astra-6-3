@@ -4,9 +4,9 @@
 
 [@Suzacque](<https://x.com/Suzacque>) · Motion graphics & animation · 0:25 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/Suzacque/status/2131566151088181615"><img alt="An illustrated portrait on a golden medallion" src="../images/suzacque-181615.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/suzacque-181615/video.a2985159c715.mp4"><img alt="An illustrated portrait on a golden medallion" src="../images/suzacque-181615.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Suzacque/status/2131566151088181615>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/suzacque-181615/video.a2985159c715.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/suzacque-181615?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Suzacque/status/2131566151088181615>)
 
 No exact prompt is available in the source material for this entry.
 

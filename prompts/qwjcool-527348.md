@@ -4,9 +4,9 @@
 
 [@qwjcool](<https://x.com/qwjcool>) · Motion graphics & animation · 0:58 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/qwjcool/status/2131570660262527348"><img alt="The solar system folds into two dimensions" src="../images/qwjcool-527348.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/qwjcool-527348/video.4126d4fa0819.mp4"><img alt="The solar system folds into two dimensions" src="../images/qwjcool-527348.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/qwjcool/status/2131570660262527348>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/qwjcool-527348/video.4126d4fa0819.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/qwjcool-527348?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/qwjcool/status/2131570660262527348>)
 
 No exact prompt is available in the source material for this entry.
 

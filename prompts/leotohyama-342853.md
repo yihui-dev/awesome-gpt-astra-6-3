@@ -4,9 +4,9 @@
 
 [@LeoTohyama](<https://x.com/LeoTohyama>) · Explainers · 0:29 · 1080 × 1920 · 2026-12-12
 
-<a href="https://x.com/LeoTohyama/status/2131572850314342853"><img alt="Counting workout reps from a fixed camera angle" src="../images/leotohyama-342853.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/leotohyama-342853/video.54025d88fd73.mp4"><img alt="Counting workout reps from a fixed camera angle" src="../images/leotohyama-342853.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/LeoTohyama/status/2131572850314342853>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/leotohyama-342853/video.54025d88fd73.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/leotohyama-342853?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/LeoTohyama/status/2131572850314342853>)
 
 No exact prompt is available in the source material for this entry.
 

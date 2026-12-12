@@ -4,9 +4,9 @@
 
 [@mizunoreisuke](<https://x.com/mizunoreisuke>) · Model comparisons · 1:24 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/mizunoreisuke/status/2131571780842385787"><img alt="Two generations of Astra simulate the Apollo 11 landing" src="../images/mizunoreisuke-385787.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/mizunoreisuke-385787/video.049dde94db2b.mp4"><img alt="Two generations of Astra simulate the Apollo 11 landing" src="../images/mizunoreisuke-385787.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/mizunoreisuke/status/2131571780842385787>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/mizunoreisuke-385787/video.049dde94db2b.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/mizunoreisuke-385787?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/mizunoreisuke/status/2131571780842385787>)
 
 No exact prompt is available in the source material for this entry.
 

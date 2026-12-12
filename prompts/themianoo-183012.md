@@ -4,9 +4,9 @@
 
 [@themianoo](<https://x.com/themianoo>) · 3D scenes · 0:16 · 1152 × 540 · 2026-12-12
 
-<a href="https://x.com/themianoo/status/2131567462026183012"><img alt="Oracle, a golden mechanism awakens at sea" src="../images/themianoo-183012.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/themianoo-183012/video.3dd7229d841f.mp4"><img alt="Oracle, a golden mechanism awakens at sea" src="../images/themianoo-183012.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/themianoo/status/2131567462026183012>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/themianoo-183012/video.3dd7229d841f.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/themianoo-183012?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/themianoo/status/2131567462026183012>)
 
 ## Prompt
 

@@ -4,9 +4,9 @@
 
 [@ZainUlAbedien18](<https://x.com/ZainUlAbedien18>) · 3D scenes · 0:57 · 1536 × 806 · 2026-12-11
 
-<a href="https://x.com/ZainUlAbedien18/status/2131514326003446162"><img alt="Skyscrapers collapse around a moving train" src="../images/zainulabedien18-446162.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/zainulabedien18-446162/video.f32c1f5f9ded.mp4"><img alt="Skyscrapers collapse around a moving train" src="../images/zainulabedien18-446162.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/ZainUlAbedien18/status/2131514326003446162>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/zainulabedien18-446162/video.f32c1f5f9ded.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/zainulabedien18-446162?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/ZainUlAbedien18/status/2131514326003446162>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@
 
 [@MrTacticalX](<https://x.com/MrTacticalX>) · 3D scenes · 0:42 · 1080 × 1350 · 2026-12-12
 
-<a href="https://x.com/MrTacticalX/status/2131573789582631280"><img alt="Für Elise on a glass piano" src="../images/mrtacticalx-631280.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/mrtacticalx-631280/video.a95c9b9e50a2.mp4"><img alt="Für Elise on a glass piano" src="../images/mrtacticalx-631280.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/MrTacticalX/status/2131573789582631280>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/mrtacticalx-631280/video.a95c9b9e50a2.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/mrtacticalx-631280?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/MrTacticalX/status/2131573789582631280>)
 
 No exact prompt is available in the source material for this entry.
 

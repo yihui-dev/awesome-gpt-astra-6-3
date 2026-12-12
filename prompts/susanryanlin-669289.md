@@ -4,9 +4,9 @@
 
 [@susanryanlin](<https://x.com/susanryanlin>) · Games & interactive experiences · 0:36 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/susanryanlin/status/2131570231038669289"><img alt="A bullet-time arena with a mechanical boss" src="../images/susanryanlin-669289.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/susanryanlin-669289/video.20a35467acf0.mp4"><img alt="A bullet-time arena with a mechanical boss" src="../images/susanryanlin-669289.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/susanryanlin/status/2131570231038669289>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/susanryanlin-669289/video.20a35467acf0.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/susanryanlin-669289?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/susanryanlin/status/2131570231038669289>)
 
 No exact prompt is available in the source material for this entry.
 

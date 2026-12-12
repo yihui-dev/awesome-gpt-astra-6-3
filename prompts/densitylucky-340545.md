@@ -4,9 +4,9 @@
 
 [@Densitylucky](<https://x.com/Densitylucky>) · 3D scenes · 0:25 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/Densitylucky/status/2131481879480340545"><img alt="A pelican cycles through a rainy night in WebGPU" src="../images/densitylucky-340545.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/densitylucky-340545/video.04bdc1af8499.mp4"><img alt="A pelican cycles through a rainy night in WebGPU" src="../images/densitylucky-340545.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Densitylucky/status/2131481879480340545>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/densitylucky-340545/video.04bdc1af8499.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/densitylucky-340545?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Densitylucky/status/2131481879480340545>)
 
 No exact prompt is available in the source material for this entry.
 

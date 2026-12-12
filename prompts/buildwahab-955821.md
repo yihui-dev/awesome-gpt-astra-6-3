@@ -4,9 +4,9 @@
 
 [@Buildwahab](<https://x.com/Buildwahab>) · Games & interactive experiences · 0:30 · 1280 × 576 · 2026-12-11
 
-<a href="https://x.com/Buildwahab/status/2131504327927955821"><img alt="Riding a dragon through a valley of waterfalls" src="../images/buildwahab-955821.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/buildwahab-955821/video.565d85c855e8.mp4"><img alt="Riding a dragon through a valley of waterfalls" src="../images/buildwahab-955821.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/Buildwahab/status/2131504327927955821>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/buildwahab-955821/video.565d85c855e8.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/buildwahab-955821?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/Buildwahab/status/2131504327927955821>)
 
 No exact prompt is available in the source material for this entry.
 

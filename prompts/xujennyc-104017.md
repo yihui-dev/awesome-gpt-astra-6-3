@@ -4,9 +4,9 @@
 
 [@xujennyc](<https://x.com/xujennyc>) · Model comparisons · 0:14 · 1920 × 1080 · 2026-12-12
 
-<a href="https://x.com/xujennyc/status/2131568117210104017"><img alt="Three models build an otter roguelike" src="../images/xujennyc-104017.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/xujennyc-104017/video.0f212d02193b.mp4"><img alt="Three models build an otter roguelike" src="../images/xujennyc-104017.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/xujennyc/status/2131568117210104017>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/xujennyc-104017/video.0f212d02193b.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/xujennyc-104017?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/xujennyc/status/2131568117210104017>)
 
 No exact prompt is available in the source material for this entry.
 

@@ -4,9 +4,9 @@ MergeMate 为自己制作宣传片 · MergeMate 為自己做了一支宣傳片
 
 [@mergemate\_ai](<https://x.com/mergemate_ai>) · Launch films · 1:00 · 1280 × 720 · 2026-12-11
 
-<a href="https://x.com/mergemate_ai/status/2131530640851964396"><img alt="MergeMate makes its own launch film" src="../images/mergemate-ai-964396.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/mergemate-ai-964396/video.e025c64ccae5.mp4"><img alt="MergeMate makes its own launch film" src="../images/mergemate-ai-964396.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/mergemate_ai/status/2131530640851964396>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/mergemate-ai-964396/video.e025c64ccae5.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/mergemate-ai-964396?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/mergemate_ai/status/2131530640851964396>)
 
 No exact prompt is available in the source material for this entry.
 

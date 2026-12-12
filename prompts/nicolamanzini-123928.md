@@ -4,9 +4,9 @@
 
 [@NicolaManzini](<https://x.com/NicolaManzini>) · Model comparisons · 0:12 · 720 × 720 · 2026-12-11
 
-<a href="https://x.com/NicolaManzini/status/2131492458253123928"><img alt="Four models build the Eiffel Tower in Three.js" src="../images/nicolamanzini-123928.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/nicolamanzini-123928/video.9437bcb5f62a.mp4"><img alt="Four models build the Eiffel Tower in Three.js" src="../images/nicolamanzini-123928.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/NicolaManzini/status/2131492458253123928>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/nicolamanzini-123928/video.9437bcb5f62a.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/nicolamanzini-123928?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/NicolaManzini/status/2131492458253123928>)
 
 No exact prompt is available in the source material for this entry.
 

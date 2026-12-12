@@ -4,9 +4,9 @@
 
 [@goaimode](<https://x.com/goaimode>) · Launch films · 1:00 · 1920 × 1080 · 2026-12-11
 
-<a href="https://x.com/goaimode/status/2131492420529344736"><img alt="Introducing Astra with synchronized sound and motion" src="../images/goaimode-344736.jpg" width="640"></a>
+<a href="https://media.skillry.dev/gpt-astra-6-3/goaimode-344736/video.e3ea1f6c8ba1.mp4"><img alt="Introducing Astra with synchronized sound and motion" src="../images/goaimode-344736.jpg" width="640"></a>
 
-[Watch the original post](<https://x.com/goaimode/status/2131492420529344736>)
+[▶ Play MP4](<https://media.skillry.dev/gpt-astra-6-3/goaimode-344736/video.e3ea1f6c8ba1.mp4>) · [Watch on Skillry](<https://skillry.dev/ai-videos/gpt-astra-6-3/goaimode-344736?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3>) · [Source post](<https://x.com/goaimode/status/2131492420529344736>)
 
 No exact prompt is available in the source material for this entry.
 

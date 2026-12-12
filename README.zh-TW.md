@@ -6,7 +6,7 @@
 
 ![GPT-6.3 Astra 作品集](images/cover.jpg)
 
-[32 部精選作品的時間碼與作者](CREDITS.md)
+[32 部精選作品的時間碼與作者](CREDITS.md) · [下載三個版本的 4K 精選剪輯](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v1.0.0)
 
 點選封面可看作者的原始貼文，點選標題可查看作品介紹和作者公開的提示詞。
 

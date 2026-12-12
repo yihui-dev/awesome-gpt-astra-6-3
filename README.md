@@ -6,7 +6,7 @@ English · [简体中文](<README.zh-CN.md>) · [繁體中文](<README.zh-TW.md>
 
 ![GPT-6.3 Astra gallery](images/cover.jpg)
 
-[Credits and timecodes for all 32 projects](CREDITS.md)
+[Credits and timecodes for all 32 projects](CREDITS.md) · [Download all three 4K edits](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v1.0.0)
 
 Open a thumbnail to watch the original post. Select the title for project details and any prompt the creator shared.
 

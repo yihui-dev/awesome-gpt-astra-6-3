@@ -6,7 +6,7 @@
 
 ![GPT-6.3 Astra 作品集](images/cover.jpg)
 
-[32 部混剪作品的时间点和署名](CREDITS.md)
+[32 部混剪作品的时间点和署名](CREDITS.md) · [下载三版 4K 混剪](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v1.0.0)
 
 点封面看作者原帖，点标题看作品详情和作者公开的提示词。
 

@@ -4,9 +4,15 @@
 
 **145 条视频 · 125 个来源账号 · 3 条附提示词**
 
-![GPT-6.3 Astra 作品集](images/cover.jpg)
+## 90 秒看 80 部作品 · v2.0.0
 
-[32 部混剪作品的时间点和署名](CREDITS.md) · [下载三版 4K 混剪](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v1.0.0)
+**[下载简中版 4K 混剪](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/download/v2.0.0/GPT-6.3-Astra-zh-4K.mp4)** · [全部三种语言](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v2.0.0) · [时间表与署名](CREDITS.md)
+
+![GPT-6.3 Astra 精彩混剪](images/cover.jpg)
+
+[0:04 游戏](CREDITS.md#chapter-1) · [0:24 动效](CREDITS.md#chapter-2) · [0:44 3D 场景](CREDITS.md#chapter-3) · [1:04 短片](CREDITS.md#chapter-4)
+
+用 ChatCut 剪辑，原始素材画质各异。
 
 点封面看作者原帖，点标题看作品详情和作者公开的提示词。
 
@@ -105,6 +111,8 @@
 <tr><td width="33%" valign="top"><a href="https://x.com/IryhaCodex/status/2131479522776416305"><img src="images/iryhacodex-416305.jpg" alt="Astra 与 Opus 的猴子建模对比" width="100%"></a><br><a href="prompts/iryhacodex-416305.md"><b>Astra 与 Opus 的猴子建模对比</b></a><br><sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">@IryhaCodex</a> · <a href="https://x.com/IryhaCodex/status/2131479522776416305">▶ 0:21</a></sub></td><td width="33%" valign="top"><a href="https://x.com/0xmurasame/status/2131557044360470819"><img src="images/0xmurasame-470819.jpg" alt="四个模型描绘夕阳下的三桅帆船" width="100%"></a><br><a href="prompts/0xmurasame-470819.md"><b>四个模型描绘夕阳下的三桅帆船</b></a><br><sub><a href="https://x.com/0xmurasame/status/2131557044360470819">@0xmurasame</a> · <a href="https://x.com/0xmurasame/status/2131557044360470819">▶ 0:10</a></sub></td><td width="33%" valign="top"><a href="https://x.com/EnvolDev/status/2131517659976261993"><img src="images/envoldev-261993.jpg" alt="四个模型模拟水上飞机穿越山谷" width="100%"></a><br><a href="prompts/envoldev-261993.md"><b>四个模型模拟水上飞机穿越山谷</b></a><br><sub><a href="https://x.com/EnvolDev/status/2131517659976261993">@EnvolDev</a> · <a href="https://x.com/EnvolDev/status/2131517659976261993">▶ 0:25</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/NicolaManzini/status/2131492458253123928"><img src="images/nicolamanzini-123928.jpg" alt="四个模型用 Three.js 搭建埃菲尔铁塔" width="100%"></a><br><a href="prompts/nicolamanzini-123928.md"><b>四个模型用 Three.js 搭建埃菲尔铁塔</b></a><br><sub><a href="https://x.com/NicolaManzini/status/2131492458253123928">@NicolaManzini</a> · <a href="https://x.com/NicolaManzini/status/2131492458253123928">▶ 0:12</a></sub></td><td width="33%" valign="top"><a href="https://x.com/Densitylucky/status/2131569731484233883"><img src="images/densitylucky-233883.jpg" alt="两代 Astra 给海底教堂打光" width="100%"></a><br><a href="prompts/densitylucky-233883.md"><b>两代 Astra 给海底教堂打光</b></a><br><sub><a href="https://x.com/Densitylucky/status/2131569731484233883">@Densitylucky</a> · <a href="https://x.com/Densitylucky/status/2131569731484233883">▶ 0:36</a></sub></td><td width="33%" valign="top"><a href="https://x.com/mizunoreisuke/status/2131571780842385787"><img src="images/mizunoreisuke-385787.jpg" alt="两代 Astra 模拟阿波罗 11 号登月" width="100%"></a><br><a href="prompts/mizunoreisuke-385787.md"><b>两代 Astra 模拟阿波罗 11 号登月</b></a><br><sub><a href="https://x.com/mizunoreisuke/status/2131571780842385787">@mizunoreisuke</a> · <a href="https://x.com/mizunoreisuke/status/2131571780842385787">▶ 1:24</a></sub></td></tr>
 </table>
+
+[旧版 v1.0.0 · 32 部作品 · 4:12](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v1.0.0) · [时间表与署名](https://github.com/yihui-dev/awesome-gpt-astra-6-3/blob/3f388ec9a5a6ad1a030d81338f3d7b722ef10a3b/CREDITS.md)
 
 ## 来源与提示词
 

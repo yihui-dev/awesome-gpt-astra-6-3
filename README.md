@@ -4,9 +4,15 @@ English · [简体中文](<README.zh-CN.md>) · [繁體中文](<README.zh-TW.md>
 
 **145 videos · 125 source accounts · 3 entries with prompts**
 
-![GPT-6.3 Astra gallery](images/cover.jpg)
+## 80 projects in 90 seconds · v2.0.0
 
-[Credits and timecodes for all 32 projects](CREDITS.md) · [Download all three 4K edits](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v1.0.0)
+**[Download the English 4K edit](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/download/v2.0.0/GPT-6.3-Astra-en-4K.mp4)** · [All three editions](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v2.0.0) · [Timecodes and credits](CREDITS.md)
+
+![GPT-6.3 Astra reel](images/cover.jpg)
+
+[0:04 Games](CREDITS.md#chapter-1) · [0:24 Motion graphics](CREDITS.md#chapter-2) · [0:44 3D](CREDITS.md#chapter-3) · [1:04 Short films](CREDITS.md#chapter-4)
+
+Edited in ChatCut. Source resolutions vary.
 
 Open a thumbnail to watch the original post. Select the title for project details and any prompt the creator shared.
 
@@ -105,6 +111,8 @@ Open a thumbnail to watch the original post. Select the title for project detail
 <tr><td width="33%" valign="top"><a href="https://x.com/IryhaCodex/status/2131479522776416305"><img src="images/iryhacodex-416305.jpg" alt="A 3D monkey modeled by Astra and Opus" width="100%"></a><br><a href="prompts/iryhacodex-416305.md"><b>A 3D monkey modeled by Astra and Opus</b></a><br><sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">@IryhaCodex</a> · <a href="https://x.com/IryhaCodex/status/2131479522776416305">▶ 0:21</a></sub></td><td width="33%" valign="top"><a href="https://x.com/0xmurasame/status/2131557044360470819"><img src="images/0xmurasame-470819.jpg" alt="Four takes on a tall ship at golden hour" width="100%"></a><br><a href="prompts/0xmurasame-470819.md"><b>Four takes on a tall ship at golden hour</b></a><br><sub><a href="https://x.com/0xmurasame/status/2131557044360470819">@0xmurasame</a> · <a href="https://x.com/0xmurasame/status/2131557044360470819">▶ 0:10</a></sub></td><td width="33%" valign="top"><a href="https://x.com/EnvolDev/status/2131517659976261993"><img src="images/envoldev-261993.jpg" alt="Four takes on an alpine seaplane flight" width="100%"></a><br><a href="prompts/envoldev-261993.md"><b>Four takes on an alpine seaplane flight</b></a><br><sub><a href="https://x.com/EnvolDev/status/2131517659976261993">@EnvolDev</a> · <a href="https://x.com/EnvolDev/status/2131517659976261993">▶ 0:25</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://x.com/NicolaManzini/status/2131492458253123928"><img src="images/nicolamanzini-123928.jpg" alt="Four models build the Eiffel Tower in Three.js" width="100%"></a><br><a href="prompts/nicolamanzini-123928.md"><b>Four models build the Eiffel Tower in Three.js</b></a><br><sub><a href="https://x.com/NicolaManzini/status/2131492458253123928">@NicolaManzini</a> · <a href="https://x.com/NicolaManzini/status/2131492458253123928">▶ 0:12</a></sub></td><td width="33%" valign="top"><a href="https://x.com/Densitylucky/status/2131569731484233883"><img src="images/densitylucky-233883.jpg" alt="Two Astra models light an underwater cathedral" width="100%"></a><br><a href="prompts/densitylucky-233883.md"><b>Two Astra models light an underwater cathedral</b></a><br><sub><a href="https://x.com/Densitylucky/status/2131569731484233883">@Densitylucky</a> · <a href="https://x.com/Densitylucky/status/2131569731484233883">▶ 0:36</a></sub></td><td width="33%" valign="top"><a href="https://x.com/mizunoreisuke/status/2131571780842385787"><img src="images/mizunoreisuke-385787.jpg" alt="Two generations of Astra simulate the Apollo 11 landing" width="100%"></a><br><a href="prompts/mizunoreisuke-385787.md"><b>Two generations of Astra simulate the Apollo 11 landing</b></a><br><sub><a href="https://x.com/mizunoreisuke/status/2131571780842385787">@mizunoreisuke</a> · <a href="https://x.com/mizunoreisuke/status/2131571780842385787">▶ 1:24</a></sub></td></tr>
 </table>
+
+[Earlier cut v1.0.0 · 32 projects · 4:12](https://github.com/yihui-dev/awesome-gpt-astra-6-3/releases/tag/v1.0.0) · [Timecodes and credits](https://github.com/yihui-dev/awesome-gpt-astra-6-3/blob/3f388ec9a5a6ad1a030d81338f3d7b722ef10a3b/CREDITS.md)
 
 ## Sources and prompts
 

@@ -1,0 +1,31 @@
+name: Suggest a video
+description: Share a GPT-6.3 Astra video with its original source.
+title: "Video submission — "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original source
+      description: Link to the creator's public post or project.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator
+      description: Provide the name or handle the creator uses for this work.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What did GPT-6.3 Astra do?
+      description: Point to the creator's explanation of their process, including any other models or tools.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Public prompt
+      description: If a prompt is public, link to the creator's exact wording. Leave this blank if none is available.

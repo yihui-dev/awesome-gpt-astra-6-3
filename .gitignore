@@ -1,0 +1,6 @@
+.DS_Store
+.env*
+*.mov
+*.mp4
+*.webm
+*.log

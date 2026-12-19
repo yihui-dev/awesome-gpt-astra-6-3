@@ -1,3 +1,37 @@
+<p align="right">
+  <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong>
+</p>
+
+<p align="center">
+  <a href="https://skillry.dev/zh-tw/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=hero_banner">
+    <img src="images/skillry-xmas-zhtw-hero.png" alt="Skillry 聖誕限時 5 折 — 一行指令裝進 920+ Agent Skills 與 35+ AI 媒體模型" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://skillry.dev/zh-tw/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=hero_cta"><img src="images/cta-claim-zhtw.png" alt="領取聖誕 5 折 · 終身買斷 $124.50" height="46"></a>
+  &nbsp;
+  <a href="https://skillry.dev/zh-tw/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=free_cta"><img src="images/cta-free-zhtw.png" alt="先安裝 87 款免費開源 Skill" height="46"></a>
+  &nbsp;
+  <a href="https://skillry.dev/zh-tw/skills/output/video?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=free_cta"><img src="images/cta-video-zhtw.png" alt="瀏覽全部影片 Skill" height="46"></a>
+</p>
+
+> **聖誕限時 5 折 · 結帳自動套用（免輸入折扣碼）** — 截止 **台北時間 1 月 4 日 16:00**（美西 1 月 3 日 23:59）· 告別零散複製提示詞，直接裝進 **920+ 實戰級 Skill** 搭配 Claude Code、Codex 與 Cursor 使用
+
+| 方案 | 聖誕 5 折價 | 包含內容 | 立即前往 |
+| --- | --- | --- | --- |
+| **創始終身買斷** `最超值` | **`$124.50` 一次買斷** ~~`$249`~~ | 解鎖全部 **920+ Pro Skill** + 未來全部新技能 + **3,000 永久 AI 點數**（永不過期） | [**立即領取 5 折 →**](https://skillry.dev/zh-tw/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
+| **Pro + AI 月繳** `首月 5 折` | **`$9.95` 首月** ~~`$19.90/月`~~ | 解鎖全站 **920+ Skills** + 每月 **500 AI 點數**直連 35+ 影片與生圖模型 | [**$9.95 體驗首月 →**](https://skillry.dev/zh-tw/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
+| **Pro 技能年繳** `首年 5 折` | **`$39.50` 首年** ~~`$79/年`~~ | 解鎖全站 **920+ Skills** 年度持續更新 | [**5 折入手年繳 →**](https://skillry.dev/zh-tw/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
+| **開源免費包** `MIT` | **`$0`** | **87 款免費 MIT Skills**（`npx skills add yihui-dev/skillry-skills`） | [**先免費試玩 →**](https://skillry.dev/zh-tw/skills?free=true&utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=free_cta) |
+
+```bash
+# 一行指令先安裝 87 款免費 MIT 開源 Skill 實測
+npx skills add yihui-dev/skillry-skills
+```
+
+---
+
 # GPT-6.3 Astra 影片精選
 
 [English](<README.md>) · [简体中文](<README.zh-CN.md>) · 繁體中文

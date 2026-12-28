@@ -4,29 +4,29 @@
 
 <p align="center">
   <a href="https://skillry.dev/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=hero_banner">
-    <img src="images/skillry-xmas-general-hero.png" alt="Skillry Christmas Sale — 50% Off 920+ Agent Skills and 35+ AI Models" width="100%">
+    <img src="images/skillry-xmas-general-hero.png" alt="Skillry Christmas Sale — 50% Off 1,000+ Agent Skills and 35+ AI Models" width="100%">
   </a>
 </p>
 
 <p align="center">
   <a href="https://skillry.dev/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=hero_cta"><img src="images/cta-claim-en.png" alt="Claim 50% Off — Lifetime $124.50" height="46"></a>
   &nbsp;
-  <a href="https://skillry.dev/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=free_cta"><img src="images/cta-free-en.png" alt="Try 87 Free MIT Skills" height="46"></a>
+  <a href="https://skillry.dev/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=free_cta"><img src="images/cta-free-en.png" alt="Try 53 Free MIT Skills" height="46"></a>
   &nbsp;
-  <a href="https://skillry.dev/skills/output/video?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=free_cta"><img src="images/cta-video-en.png" alt="Browse Video Skills (920+)" height="46"></a>
+  <a href="https://skillry.dev/skills/output/video?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-gpt-astra-6-3_xmas2026&amp;utm_content=free_cta"><img src="images/cta-video-en.png" alt="Browse Video Skills (1,000+)" height="46"></a>
 </p>
 
-> **Christmas Sale · 50% Off Auto-Applied at Checkout (No Code Needed)** — Ends **Jan 3 at 11:59 PM PT** (Jan 4 at 16:00 Beijing Time) · Turn demos like these into your own videos with **920+ production Skills** for Claude Code, Codex & Cursor
+> **Christmas Sale · 50% Off Auto-Applied at Checkout (No Code Needed)** — Ends **Jan 3 at 11:59 PM PT** (Jan 4 at 16:00 Beijing Time) · Turn demos like these into your own videos with **1,000+ production Skills** for Claude Code, Codex & Cursor
 
 | Plan | Christmas Price | What You Unlock | Action |
 | --- | --- | --- | --- |
-| **Founding Lifetime** `BEST VALUE` | **`$124.50` once** ~~`$249`~~ | All **920+ Pro Skills** + every future Pro release + **3,000 permanent AI credits** (never expire) | [**Claim 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
-| **Pro + AI Monthly** `50% OFF` | **`$9.95` first month** ~~`$19.90/mo`~~ | Full **920+ Skills** library + **500 AI credits/mo** across 35+ AI video & image models | [**Start for $9.95 →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
-| **Pro Skills Only** `50% OFF` | **`$39.50` first year** ~~`$79/yr`~~ | Full **920+ Skills** library with annual updates | [**Get Annual 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
-| **Free Open-Source Pack** `MIT` | **`$0`** | **87 Free MIT Skills** (`npx skills add yihui-dev/skillry-skills`) | [**Test Free Pack →**](https://skillry.dev/skills?free=true&utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=free_cta) |
+| **Founding Lifetime** `BEST VALUE` | **`$124.50` once** ~~`$249`~~ | All **1,000+ Pro Skills** + every future Pro release + **3,000 permanent AI credits** (never expire) | [**Claim 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
+| **Pro + AI Monthly** `50% OFF` | **`$9.95` first month** ~~`$19.90/mo`~~ | Full **1,000+ Skills** library + **500 AI credits/mo** across 35+ AI video & image models | [**Start for $9.95 →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
+| **Pro Skills Only** `50% OFF` | **`$39.50` first year** ~~`$79/yr`~~ | Full **1,000+ Skills** library with annual updates | [**Get Annual 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=hero_cta) |
+| **Free Open-Source Pack** `MIT` | **`$0`** | **53 Free MIT Skills** (`npx skills add yihui-dev/skillry-skills`) | [**Test Free Pack →**](https://skillry.dev/skills?free=true&utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6-3_xmas2026&utm_content=free_cta) |
 
 ```bash
-# Install 87 free MIT Skills in 1 command to test first
+# Install 53 free MIT Skills in 1 command to test first
 npx skills add yihui-dev/skillry-skills
 ```
 
